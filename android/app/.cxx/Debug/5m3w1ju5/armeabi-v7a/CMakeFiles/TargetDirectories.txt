@@ -1,0 +1,2 @@
+C:/Users/keera/AndroidStudioProjects/quiztime_application/android/app/.cxx/Debug/5m3w1ju5/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/keera/AndroidStudioProjects/quiztime_application/android/app/.cxx/Debug/5m3w1ju5/armeabi-v7a/CMakeFiles/rebuild_cache.dir
